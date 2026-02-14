@@ -1,0 +1,17 @@
+{
+  "name": "Atilla",
+  "surname": "Tokmak",
+  "email": "atilla1tokmak2@gmail.com",
+  "identificationNumber": "123456789",
+  "contact": {
+    "countryCode": "+966",
+    "phoneNumber": "4142223333"
+  },
+  "address": {
+    "description": "Home address",
+    "city": "New York",
+    "town": "Brooklyn",
+    "district": "District 1",
+    "code": "10001"
+  }
+}

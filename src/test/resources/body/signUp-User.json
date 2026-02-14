@@ -1,0 +1,10 @@
+{
+  "name": "Atilla",
+  "surname": "Tokmak",
+  "email": "atillatokmak@example.com",
+  "password": "strongPassword123!",
+  "contact": {
+    "countryCode": "+90",
+    "phoneNumber": "211212121212"
+  }
+}
