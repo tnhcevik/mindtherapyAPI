@@ -1,11 +1,11 @@
 {
-  "name": "Atilla",
-  "surname": "Tokmak",
-  "email": "atilla1tokmak2@gmail.com",
+  "name": "Emre",
+  "surname": "Parlak",
+  "email": "mr.prlk@gmail.com",
   "identificationNumber": "123456789",
   "contact": {
-    "countryCode": "+966",
-    "phoneNumber": "4142223333"
+    "countryCode": "+90",
+    "phoneNumber": "5551234567"
   },
   "address": {
     "description": "Home address",
