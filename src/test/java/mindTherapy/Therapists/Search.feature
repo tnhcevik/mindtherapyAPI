@@ -1,9 +1,10 @@
-Feature: Terapist icin OAuth hata isleyici
+Feature: Sayfalama ozelligiyle terapistleri arayin ve filtreleyin.
+
   Background:
     * def myToken = call read('classpath:caller/tokenCall.feature') {email:'jotepa7669@wacold.com',password:'Asd1234.'};
     * def authToken = 'Bearer '+myToken.Token
 
-  Scenario:OAuth hatalarını ele alır ve ön yüze yönlendirir.
+  Scenario:Sayfalama ozelligiyle terapistleri arayin ve filtreleyin.
     * url baseURL
     * path 'therapists/search'
     * header Authorization =  authToken

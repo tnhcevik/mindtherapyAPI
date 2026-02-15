@@ -1,9 +1,10 @@
-Feature:
+Feature:Tum terapistlere ulasin
+
   Background:
     * def myToken = call read('classpath:caller/tokenCall.feature') {email:'jotepa7669@wacold.com',password:'Asd1234.'};
     * def authToken = 'Bearer '+myToken.Token
 
-  Scenario:Get All Therapists
+  Scenario:Tum terapistlere ulasin
     * url baseURL
     * path 'therapists'
     * header Authorization =  authToken

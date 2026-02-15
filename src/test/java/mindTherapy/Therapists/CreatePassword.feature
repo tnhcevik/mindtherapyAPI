@@ -1,13 +1,16 @@
-Feature: Stripe hesabını sil
+Feature:Sifre sifirlama e-postasi gonder
+
   Background:
     * def myToken = call read('classpath:caller/tokenCall.feature') {email:'jotepa7669@wacold.com',password:'Asd1234.'};
     * def authToken = 'Bearer '+myToken.Token
 
-  Scenario:Terapistin Stripe Connect hesabını siler ve ödeme özelliklerini devre dışı bırakır.
+  Scenario:Sifre sifirlama e-postasi gonder
     * url baseURL
-    * path 'therapists/stripe/account'
+    * path 'therapists/forgot-password'
     * header Authorization =  authToken
-    * method delete
+    * def myBody = read('classpath:body/forgot-password.json')
+    * request myBody
+    * method post
     * print response
-    * status 404
-    * match response.message == 'Stripe account not found'
+    * status 200
+    * match response.message == 'Password reset link sent to your email account'

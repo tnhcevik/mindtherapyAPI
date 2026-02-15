@@ -1,4 +1,5 @@
 Feature: Terapist Facebook OAUTH girisi
+
   Background:
     * def myToken = call read('classpath:caller/tokenCall.feature') {email:'jotepa7669@wacold.com',password:'Asd1234.'};
     * def authToken = 'Bearer '+myToken.Token
@@ -11,3 +12,4 @@ Feature: Terapist Facebook OAUTH girisi
     * print response
     * status 500
     * match response.message == 'Unknown authentication strategy \"facebook-therapist\"'
+    * match response.error.status == 'error'
