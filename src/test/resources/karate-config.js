@@ -6,7 +6,7 @@ function fn() {
 
   }
   var config = { // base config JSON
-    baseURL: 'https://api.mindtherapycounselling.com/api/v1/',
+    baseURL: 'https://dev.api.mindtherapycounselling.com/api/v1/',
 
   };
   if (env == 'stage') {
