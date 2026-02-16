@@ -1,0 +1,17 @@
+{
+  "name": "Emre",
+  "surname": "Parlak",
+  "email": "mr.prlk@gmail.com",
+  "identificationNumber": "123456789",
+  "contact": {
+    "countryCode": "+90",
+    "phoneNumber": "5551234567"
+  },
+  "address": {
+    "description": "Home address",
+    "city": "New York",
+    "town": "Brooklyn",
+    "district": "District 1",
+    "code": "10001"
+  }
+}
