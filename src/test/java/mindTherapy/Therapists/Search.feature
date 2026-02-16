@@ -9,7 +9,6 @@ Feature: Sayfalama ozelligiyle terapistleri arayin ve filtreleyin.
     * path 'therapists/search'
     * header Authorization =  authToken
     * method get
-    * print response
     * status 200
     * match response.therapists[0].education[0].school == 'istanbul üni'
     * match response.therapists[1].education[0].school == 'Istanbul University'

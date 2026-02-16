@@ -9,7 +9,6 @@ Feature: Tum terapistleri bulun
     * path 'therapists'
     * header Authorization =  authToken
     * method get
-    * print response
     * status 200
     * match response[0].education[0]._id == '6908823e178a4ccc25601bad'
     * match response[0].name == 'Emre'

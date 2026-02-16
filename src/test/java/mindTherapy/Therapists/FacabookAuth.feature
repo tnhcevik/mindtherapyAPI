@@ -9,7 +9,6 @@ Feature: Terapist Facebook OAUTH girisi
     * path 'therapists/auth/facebook'
     * header Authorization =  authToken
     * method get
-    * print response
     * status 500
     * match response.message == 'Unknown authentication strategy \"facebook-therapist\"'
     * match response.error.status == 'error'

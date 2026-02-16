@@ -12,7 +12,6 @@ Feature: Terapist Hesabi Guncellemesi
     * request requestBody
     * method put
     * status 404
-    * print response
     * match response.error.status == 'error'
     * match response.message == 'Stripe account not found'
 

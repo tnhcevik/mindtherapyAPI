@@ -11,6 +11,5 @@ Feature:Sifre sifirlama e-postasi gonder
     * def myBody = read('classpath:body/forgot-password.json')
     * request myBody
     * method post
-    * print response
     * status 200
     * match response.message == 'Password reset link sent to your email account'

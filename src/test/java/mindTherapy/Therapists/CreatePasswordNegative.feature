@@ -11,6 +11,5 @@ Feature:Sifre sifirlama e-postasi gonder
     * def myBody = read('classpath:body/ForgotYanlısPass.json')
     * request myBody
     * method post
-    * print response
     * status 404
     * match response.message == 'Therapist not found'

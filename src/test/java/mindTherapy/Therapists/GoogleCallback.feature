@@ -9,6 +9,5 @@ Feature: Terapist google callback girisi
     * path 'therapists/auth/google/callback'
     * header Authorization =  authToken
     * method get
-    * print response
     * status 500
     * match response.message == 'Unknown authentication strategy \"google-therapist\"'

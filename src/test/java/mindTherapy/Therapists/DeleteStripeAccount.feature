@@ -9,7 +9,6 @@ Feature: Stripe hesabini sil
     * path 'therapists/stripe/account'
     * header Authorization =  authToken
     * method delete
-    * print response
     * status 404
     * match response.message == 'Stripe account not found'
     * match response.error.status == 'error'

@@ -9,7 +9,6 @@ Feature: Mevcut kullaniciya ait kullanici verilerini alin
     * path 'therapists/current-user'
     * header Authorization =  authToken
     * method get
-    * print response
     * status 404
     * match response.message == 'Therapist not found'
     * match response.error.status == 'error'
