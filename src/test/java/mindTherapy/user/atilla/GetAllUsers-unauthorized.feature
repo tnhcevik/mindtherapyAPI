@@ -9,4 +9,5 @@ Feature: Get Current User - Unauthorized
     * header Authorization = 'Bearer invalid.token.value'
     * path 'users/current-user'
     * url baseURL
+    * match response.message == 'Please login to access this resource'
 
